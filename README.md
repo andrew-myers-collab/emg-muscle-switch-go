@@ -5,6 +5,8 @@ or sore. Do not use it to control anything where a missed or false click can cau
 
 # emg-muscle-switch-go
 
+[![ci](https://github.com/andrew-myers-collab/emg-muscle-switch-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/emg-muscle-switch-go/actions/workflows/ci.yml)
+
 A Go port of the Python project `emg-muscle-switch`. Same rules, same rule IDs, same results on the same
 synthetic data. Standard library only.
 
