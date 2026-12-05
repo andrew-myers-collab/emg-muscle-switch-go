@@ -1,0 +1,13 @@
+{
+ "files": [
+  {
+   "file": "weak_cal.csv",
+   "calibration": null,
+   "events": [],
+   "clicks": 0,
+   "holds": 0,
+   "code": "CAL002",
+   "error": "CAL002 signal too weak: check electrodes"
+  }
+ ]
+}

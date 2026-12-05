@@ -1,0 +1,44 @@
+{
+ "files": [
+  {
+   "file": "lead_off.csv",
+   "calibration": {
+    "mu": 0.0038907513989352937,
+    "sigma": 0.0004174136722203732,
+    "mvc": 0.1915239934783011,
+    "on": 0.060180724022745026,
+    "off": 0.03203573771084016
+   },
+   "events": [
+    {
+     "t_s": 11.071,
+     "kind": "press"
+    },
+    {
+     "t_s": 11.407,
+     "kind": "release"
+    },
+    {
+     "t_s": 12.58,
+     "kind": "press"
+    },
+    {
+     "t_s": 12.915,
+     "kind": "release"
+    },
+    {
+     "t_s": 15.019,
+     "kind": "artifact"
+    },
+    {
+     "t_s": 16.999,
+     "kind": "fault"
+    }
+   ],
+   "clicks": 2,
+   "holds": 0,
+   "code": "FLT001",
+   "error": "FLT001 lead-off: check electrodes and leads"
+  }
+ ]
+}

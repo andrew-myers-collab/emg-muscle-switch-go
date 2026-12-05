@@ -1,0 +1,1 @@
+run samples/clicks.csv --mains 60

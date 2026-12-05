@@ -1,0 +1,1 @@
+run samples/rapid.csv --mains 60

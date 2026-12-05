@@ -1,0 +1,1 @@
+too_weak.csv: 0 click(s), 0 hold(s); on=0.063 V off=0.033 V

@@ -1,0 +1,1 @@
+run samples/weak_clicks.csv --mains 60

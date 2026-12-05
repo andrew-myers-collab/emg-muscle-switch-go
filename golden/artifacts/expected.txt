@@ -1,0 +1,3 @@
+artifacts.csv: 0 click(s), 0 hold(s); on=0.058 V off=0.031 V
+  19.019 s  artifact
+  21.019 s  artifact

@@ -1,0 +1,11 @@
+rapid.csv: 5 click(s), 0 hold(s); on=0.060 V off=0.032 V
+  11.072 s  press
+  11.405 s  release
+  11.881 s  press
+  12.210 s  release
+  12.672 s  press
+  13.011 s  release
+  13.472 s  press
+  13.809 s  release
+  14.299 s  press
+  14.608 s  release

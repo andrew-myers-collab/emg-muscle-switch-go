@@ -1,0 +1,58 @@
+{
+ "files": [
+  {
+   "file": "rapid.csv",
+   "calibration": {
+    "mu": 0.003978310065730016,
+    "sigma": 0.0004300426224812116,
+    "mvc": 0.19006297886136903,
+    "on": 0.05980371070442172,
+    "off": 0.031891010385075864
+   },
+   "events": [
+    {
+     "t_s": 11.072,
+     "kind": "press"
+    },
+    {
+     "t_s": 11.405,
+     "kind": "release"
+    },
+    {
+     "t_s": 11.881,
+     "kind": "press"
+    },
+    {
+     "t_s": 12.21,
+     "kind": "release"
+    },
+    {
+     "t_s": 12.672,
+     "kind": "press"
+    },
+    {
+     "t_s": 13.011,
+     "kind": "release"
+    },
+    {
+     "t_s": 13.472,
+     "kind": "press"
+    },
+    {
+     "t_s": 13.809,
+     "kind": "release"
+    },
+    {
+     "t_s": 14.299,
+     "kind": "press"
+    },
+    {
+     "t_s": 14.608,
+     "kind": "release"
+    }
+   ],
+   "clicks": 5,
+   "holds": 0
+  }
+ ]
+}

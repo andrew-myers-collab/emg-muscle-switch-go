@@ -1,0 +1,98 @@
+{
+ "files": [
+  {
+   "file": "hum_50.csv",
+   "calibration": {
+    "mu": 0.0039979348970445566,
+    "sigma": 0.00047528805719459697,
+    "mvc": 0.18339864441498135,
+    "on": 0.057818147752425594,
+    "off": 0.030908041324735076
+   },
+   "events": [
+    {
+     "t_s": 11.067,
+     "kind": "press"
+    },
+    {
+     "t_s": 11.411,
+     "kind": "release"
+    },
+    {
+     "t_s": 12.576,
+     "kind": "press"
+    },
+    {
+     "t_s": 12.909,
+     "kind": "release"
+    },
+    {
+     "t_s": 14.068,
+     "kind": "press"
+    },
+    {
+     "t_s": 14.401,
+     "kind": "release"
+    },
+    {
+     "t_s": 15.565,
+     "kind": "press"
+    },
+    {
+     "t_s": 15.906,
+     "kind": "release"
+    },
+    {
+     "t_s": 17.073,
+     "kind": "press"
+    },
+    {
+     "t_s": 17.408,
+     "kind": "release"
+    },
+    {
+     "t_s": 18.573,
+     "kind": "press"
+    },
+    {
+     "t_s": 18.912,
+     "kind": "release"
+    },
+    {
+     "t_s": 20.073,
+     "kind": "press"
+    },
+    {
+     "t_s": 20.411,
+     "kind": "release"
+    },
+    {
+     "t_s": 21.577,
+     "kind": "press"
+    },
+    {
+     "t_s": 21.908,
+     "kind": "release"
+    },
+    {
+     "t_s": 23.08,
+     "kind": "press"
+    },
+    {
+     "t_s": 23.413,
+     "kind": "release"
+    },
+    {
+     "t_s": 24.577,
+     "kind": "press"
+    },
+    {
+     "t_s": 24.903,
+     "kind": "release"
+    }
+   ],
+   "clicks": 10,
+   "holds": 0
+  }
+ ]
+}

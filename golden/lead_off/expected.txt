@@ -1,0 +1,8 @@
+lead_off.csv: 2 click(s), 0 hold(s); on=0.060 V off=0.032 V
+  11.071 s  press
+  11.407 s  release
+  12.580 s  press
+  12.915 s  release
+  15.019 s  artifact
+  16.999 s  fault
+  FLT001 lead-off: check electrodes and leads

@@ -1,0 +1,9 @@
+# Go build and test output
+*.exe
+*.test
+*.out
+coverage.*
+demo-output.txt
+out.json
+.idea/
+.vscode/

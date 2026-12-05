@@ -1,0 +1,3 @@
+chatter.csv: 1 click(s), 0 hold(s); on=0.063 V off=0.033 V
+  11.073 s  press
+  11.899 s  release

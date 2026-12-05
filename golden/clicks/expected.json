@@ -1,0 +1,98 @@
+{
+ "files": [
+  {
+   "file": "clicks.csv",
+   "calibration": {
+    "mu": 0.0037818599646796984,
+    "sigma": 0.00043392365043003434,
+    "mvc": 0.19147352758516795,
+    "on": 0.06008936025082617,
+    "off": 0.031935610107752935
+   },
+   "events": [
+    {
+     "t_s": 11.079,
+     "kind": "press"
+    },
+    {
+     "t_s": 11.407,
+     "kind": "release"
+    },
+    {
+     "t_s": 12.581,
+     "kind": "press"
+    },
+    {
+     "t_s": 12.911,
+     "kind": "release"
+    },
+    {
+     "t_s": 14.086,
+     "kind": "press"
+    },
+    {
+     "t_s": 14.405,
+     "kind": "release"
+    },
+    {
+     "t_s": 15.576,
+     "kind": "press"
+    },
+    {
+     "t_s": 15.904,
+     "kind": "release"
+    },
+    {
+     "t_s": 17.078,
+     "kind": "press"
+    },
+    {
+     "t_s": 17.402,
+     "kind": "release"
+    },
+    {
+     "t_s": 18.585,
+     "kind": "press"
+    },
+    {
+     "t_s": 18.923,
+     "kind": "release"
+    },
+    {
+     "t_s": 20.082,
+     "kind": "press"
+    },
+    {
+     "t_s": 20.402,
+     "kind": "release"
+    },
+    {
+     "t_s": 21.585,
+     "kind": "press"
+    },
+    {
+     "t_s": 21.913,
+     "kind": "release"
+    },
+    {
+     "t_s": 23.075,
+     "kind": "press"
+    },
+    {
+     "t_s": 23.405,
+     "kind": "release"
+    },
+    {
+     "t_s": 24.57,
+     "kind": "press"
+    },
+    {
+     "t_s": 24.913,
+     "kind": "release"
+    }
+   ],
+   "clicks": 10,
+   "holds": 0
+  }
+ ]
+}

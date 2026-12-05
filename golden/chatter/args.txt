@@ -1,0 +1,1 @@
+run samples/chatter.csv --mains 60

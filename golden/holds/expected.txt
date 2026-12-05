@@ -1,0 +1,10 @@
+holds.csv: 3 click(s), 3 hold(s); on=0.059 V off=0.032 V
+  11.065 s  press
+  12.065 s  hold
+  12.606 s  release
+  14.073 s  press
+  15.073 s  hold
+  15.601 s  release
+  17.076 s  press
+  18.076 s  hold
+  18.606 s  release

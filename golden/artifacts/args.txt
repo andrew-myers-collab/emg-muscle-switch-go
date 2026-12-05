@@ -1,0 +1,1 @@
+run samples/artifacts.csv --mains 60

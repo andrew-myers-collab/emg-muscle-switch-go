@@ -1,0 +1,114 @@
+{
+ "files": [
+  {
+   "file": "fatigue.csv",
+   "calibration": {
+    "mu": 0.00396292030003788,
+    "sigma": 0.0004657699376970162,
+    "mvc": 0.18802082561958006,
+    "on": 0.05918029189590052,
+    "off": 0.031571606097969204
+   },
+   "events": [
+    {
+     "t_s": 11.065,
+     "kind": "press"
+    },
+    {
+     "t_s": 11.411,
+     "kind": "release"
+    },
+    {
+     "t_s": 12.57,
+     "kind": "press"
+    },
+    {
+     "t_s": 12.911,
+     "kind": "release"
+    },
+    {
+     "t_s": 14.079,
+     "kind": "press"
+    },
+    {
+     "t_s": 14.408,
+     "kind": "release"
+    },
+    {
+     "t_s": 15.559,
+     "kind": "press"
+    },
+    {
+     "t_s": 15.908,
+     "kind": "release"
+    },
+    {
+     "t_s": 17.07,
+     "kind": "press"
+    },
+    {
+     "t_s": 17.407,
+     "kind": "release"
+    },
+    {
+     "t_s": 18.564,
+     "kind": "press"
+    },
+    {
+     "t_s": 18.913,
+     "kind": "release"
+    },
+    {
+     "t_s": 20.066,
+     "kind": "press"
+    },
+    {
+     "t_s": 20.41,
+     "kind": "release"
+    },
+    {
+     "t_s": 21.568,
+     "kind": "press"
+    },
+    {
+     "t_s": 21.904,
+     "kind": "release"
+    },
+    {
+     "t_s": 23.083,
+     "kind": "press"
+    },
+    {
+     "t_s": 23.409,
+     "kind": "release"
+    },
+    {
+     "t_s": 24.586,
+     "kind": "press"
+    },
+    {
+     "t_s": 24.899,
+     "kind": "release"
+    },
+    {
+     "t_s": 26.093,
+     "kind": "press"
+    },
+    {
+     "t_s": 26.406,
+     "kind": "release"
+    },
+    {
+     "t_s": 27.579,
+     "kind": "press"
+    },
+    {
+     "t_s": 27.902,
+     "kind": "release"
+    }
+   ],
+   "clicks": 12,
+   "holds": 0
+  }
+ ]
+}
